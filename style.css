@@ -2,3 +2,12 @@ body {
   background-color: rgb(178, 250, 70);
   margin: 0;
 }
+
+.contenedor {
+  border: 5px solid black;
+  border-radius: 10px;
+  .tarjeta {
+    text-align: center;
+    
+  }
+}
